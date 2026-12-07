@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "Yodo1MasMediationYodo1", targets: ["Yodo1MasMediationYodo1Target"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationYodo1 ====================
@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationYodo1",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationYodo1/Yodo1MasMediationYodo1-5.0.0-beta.5.zip",
-            checksum: "58f43e31b9260a231fc4a56f966745b85c9dea8ccbba1ea16ae82bc04d0a5fb0"
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationYodo1/Yodo1MasMediationYodo1-5.0.0-beta.6.zip",
+            checksum: "2a7e3a4bea71a2021b004ad59e165125e59051783a81be4790f1ffdfe22173cb"
         ),
     ]
 )
